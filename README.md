@@ -22,6 +22,3 @@
 
 Learn. Code. Build. Repeat. 🚀
 
-##Github Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=GavDevOso&theme=dracula&hide_border=true&locale=es&short_numbers=true)](https://git.io/streak-stats)
